@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yilikal_Fikru_pf</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Space Grotesk (display) + JetBrains Mono (code/utility) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================
+       CURSOR GLOW — follows mouse pointer
+  ============================================================ -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ============================================================
+       NAV
+  ============================================================ -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+
+      <!-- Logo / wordmark -->
+      <a href="#hero" class="nav__logo" aria-label="Home">
+        <span class="nav__logo-bracket">[</span>DU<span class="nav__logo-bracket">]</span>
+      </a>
+
+      <!-- Desktop links -->
+      <ul class="nav__links" role="list">
+        <li><a href="#about"    class="nav__link">about</a></li>
+        <li><a href="#skills"   class="nav__link">skills</a></li>
+        <li><a href="#projects" class="nav__link">projects</a></li>
+        <li><a href="#timeline" class="nav__link">timeline</a></li>
+        <li><a href="#contact"  class="nav__link">contact</a></li>
+      </ul>
+
+      <!-- CTA -->
+      <a href="#contact" class="btn btn--outline nav__cta">Hire me</a>
+      <button class="btn btn--ghost nav__theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark/night mode" title="Toggle dark/night mode">
+        <span class="theme-toggle__icon">🌙</span>
+      </button>
+
+      <!-- Mobile hamburger -->
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="nav__drawer" id="navDrawer" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#about"    class="nav__link">about</a></li>
+        <li><a href="#skills"   class="nav__link">skills</a></li>
+        <li><a href="#projects" class="nav__link">projects</a></li>
+        <li><a href="#timeline" class="nav__link">timeline</a></li>
+        <li><a href="#contact"  class="nav__link">contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+    ============================================================ -->
+    <section class="hero" id="hero">
+
+      <!-- Animated canvas — oscilloscope / signal grid -->
+      <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+
+      <!-- Floating chip badges -->
+      <div class="hero__chips" aria-hidden="true">
+        <span class="chip chip--ml">ML</span>
+        <span class="chip chip--db">DB</span>
+        <span class="chip chip--net">NET</span>
+      </div>
+
+      <div class="hero__content">
+        <!-- Status pill -->
+        <div class="hero__status">
+          <span class="hero__status-dot"></span>
+          Available for opportunities
+        </div>
+
+        <!-- Headline -->
+        <h1 class="hero__headline">
+          <span class="hero__line hero__line--dim">Hi, I'm</span>
+          <span class="hero__name" id="heroName">YILIKAL</span>
+          <span class="hero__line">
+            Software &amp;
+            <span class="hero__accent typewriter" id="typewriter"></span>
+          </span>
+        </h1>
+
+        <!-- Sub-tagline -->
+       <p class="hero__sub">
+  Information Science Graduate passionate about Artificial Intelligence, Database Systems, Networking, and Web Development, building practical solutions that solve real-world problems.
+</p>
+
+        <!-- CTAs -->
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="#contact"  class="btn btn--ghost">Get in touch</a>
+        </div>
+
+        <!-- Quick stats -->
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-target="5">0</span>
+            <span class="hero__stat-label">Projects shipped</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-target="3">0</span>
+            <span class="hero__stat-label">Core domains</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-target="4">0</span>
+            <span class="hero__stat-label">Years learning</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="hero__scroll" aria-hidden="true">
+        <span>scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT
+    ============================================================ -->
+    <section class="section about" id="about">
+      <div class="container">
+
+        <div class="section__label">// about_me</div>
+
+        <div class="about__grid">
+
+          <!-- Avatar card -->
+          <div class="about__avatar-wrap reveal">
+            <div class="about__avatar">
+              <!-- Profile image — place your photo at assets/images/profile.jpg -->
+              <img
+                src="assets/images/profile.jpg"
+                alt="Profile photo of DU"
+                class="about__img"
+                width="320" height="320"
+                onerror="this.onerror=null; this.src='https://placehold.co/320x320/0d1117/00d4ff?text=DU';"
+              />
+              <!-- Decorative corner brackets -->
+              <div class="about__frame-tl" aria-hidden="true"></div>
+              <div class="about__frame-br" aria-hidden="true"></div>
+            </div>
+
+            <!-- Social links under avatar -->
+            <div class="about__socials">
+              <a href="https://github.com/Yilikal-git?tab=repositories" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </a>
+              <a href="https://www.linkedin.com/in/yilikal-fikru-67509436a/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                LinkedIn
+              </a>
+              <a href="mailto:yilikalfikru71@gmail.com" class="social-link" aria-label="Email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                Email
+              </a>
+            </div>
+          </div>
+
+          <!-- Bio text -->
+          <div class="about__text reveal">
+            <h2 class="about__heading">
+               Turning ideas into<br/>
+              <span class="text-accent">intelligent, practical solutions.</span>
+            </h2>
+
+           <p>
+  I am a recent Information Science graduate 
+  with a strong interest in Artificial Intelligence, 
+  database systems, networking, 
+  and software development.
+   Throughout my academic journey, I have focused on building practical solutions that combine research, engineering, and real-world problem solving.
+</p>
+
+<p>
+  My experience includes developing an AI-powered wheat disease classification system using deep learning, conducting research on machine learning techniques for database query optimization during my internship at INSA, and designing enterprise network infrastructures. These projects strengthened my ability to analyze complex problems and transform ideas into reliable, user-focused solutions.
+</p>
+
+<p>
+  I enjoy continuously learning new technologies, improving my technical skills, and taking on challenging projects that create meaningful impact. My goal is to build technology that is intelligent, efficient, and accessible to the people who use it.
+</p>
+
+            <!-- Terminal-style facts -->
+            <div class="terminal-box">
+              <div class="terminal-box__bar">
+                <span class="dot dot--red"></span>
+                <span class="dot dot--yellow"></span>
+                <span class="dot dot--green"></span>
+                <span class="terminal-box__title">Yilikal@portfolio:~$</span>
+              </div>
+              <div class="terminal-box__body">
+                <p><span class="prompt">~</span> <span class="cmd">cat about.json</span></p>
+                <p><span class="key">"location"</span>: <span class="val">"Ethiopia 🇪🇹"</span>,</p>
+                <p><span class="key">"degree"</span>: <span class="val">"B.Sc · Information Science"</span>,</p>
+                <p><span class="key">"focus"</span>: <span class="val">["ML", "DB Optimization", "Networks"]</span>,</p>
+                <p><span class="key">"status"</span>: <span class="val">"open_to_work": true</span></p>
+              </div>
+            </div>
+
+            <a href="#" class="btn btn--primary" download>Download Résumé ↓</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS
+    ============================================================ -->
+    <section class="section skills" id="skills">
+      <div class="container">
+
+        <div class="section__label">// tech_stack</div>
+        <h2 class="section__heading reveal">Core Competencies</h2>
+
+        <!-- Domain cards -->
+        <div class="skills__domains">
+
+          <!-- ML -->
+          <div class="domain-card reveal" data-domain="ml">
+            <div class="domain-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="24" cy="24" r="4"/>
+                <circle cx="8"  cy="12" r="3"/>
+                <circle cx="40" cy="12" r="3"/>
+                <circle cx="8"  cy="36" r="3"/>
+                <circle cx="40" cy="36" r="3"/>
+                <circle cx="24" cy="6"  r="3"/>
+                <circle cx="24" cy="42" r="3"/>
+                <line x1="24" y1="20" x2="11"  y2="14"/>
+                <line x1="24" y1="20" x2="37"  y2="14"/>
+                <line x1="24" y1="28" x2="11"  y2="34"/>
+                <line x1="24" y1="28" x2="37"  y2="34"/>
+                <line x1="24" y1="20" x2="24"  y2="9"/>
+                <line x1="24" y1="28" x2="24"  y2="39"/>
+              </svg>
+            </div>
+            <h3 class="domain-card__title">Machine Learning</h3>
+            <p class="domain-card__desc">Applied machine learning focused on deep learning and computer vision.
+               Experienced in building, training, evaluating, 
+               and deploying AI-powered applications using modern deep learning frameworks.</p>
+            <div class="skill-pills">
+              <span class="pill">Python</span>
+              <span class="pill">scikit-learn</span>
+              <span class="pill">PyTorch</span>
+              <span class="pill">Pandas</span>
+              <span class="pill">NumPy</span>
+              <span class="pill">MLflow</span>
+            </div>
+            <div class="domain-card__bar">
+              <div class="domain-card__bar-fill" style="--pct: 82%"></div>
+            </div>
+          </div>
+
+          <!-- DB -->
+          <div class="domain-card reveal" data-domain="db">
+            <div class="domain-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                <ellipse cx="24" cy="12" rx="16" ry="5"/>
+                <path d="M8 12v12c0 2.76 7.16 5 16 5s16-2.24 16-5V12"/>
+                <path d="M8 24v12c0 2.76 7.16 5 16 5s16-2.24 16-5V24"/>
+              </svg>
+            </div>
+            <h3 class="domain-card__title">Database Engineering</h3>
+            <p class="domain-card__desc">Knowledge of relational database design, SQL, query optimization, and database performance analysis. Experienced in researching machine learning techniques for query optimization through my internship project at INSA.</p>
+            <div class="skill-pills">
+              <span class="pill">PostgreSQL</span>
+              <span class="pill">MySQL</span>
+              <span class="pill">MongoDB</span>
+              <span class="pill">Redis</span>
+              <span class="pill">SQL</span>
+              <span class="pill">Query Opt.</span>
+            </div>
+            <div class="domain-card__bar">
+              <div class="domain-card__bar-fill" style="--pct: 78%"></div>
+            </div>
+          </div>
+
+          <!-- NET -->
+          <div class="domain-card reveal" data-domain="net">
+            <div class="domain-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="4"  y="18" width="10" height="12" rx="2"/>
+                <rect x="34" y="4"  width="10" height="12" rx="2"/>
+                <rect x="34" y="32" width="10" height="12" rx="2"/>
+                <line x1="14" y1="24" x2="34" y2="10"/>
+                <line x1="14" y1="24" x2="34" y2="38"/>
+                <line x1="34" y1="10" x2="34" y2="16"/>
+                <line x1="34" y1="38" x2="34" y2="32"/>
+              </svg>
+            </div>
+            <h3 class="domain-card__title">Network Infrastructure</h3>
+            <p class="domain-card__desc">Knowledge of enterprise network design, TCP/IP, IP addressing, VLANs, routing, switching, and network security fundamentals. Experienced in designing and simulating reliable network infrastructures for real-world scenarios.</p>
+            <div class="skill-pills">
+              <span class="pill">TCP/IP</span>
+              <span class="pill">Linux</span>
+              <span class="pill">Docker</span>
+              <span class="pill">REST APIs</span>
+              <span class="pill">gRPC</span>
+              <span class="pill">Wireshark</span>
+            </div>
+            <div class="domain-card__bar">
+              <div class="domain-card__bar-fill" style="--pct: 74%"></div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Tools grid -->
+        <div class="tools-grid reveal">
+          <div class="tools-grid__label">Also proficient in</div>
+          <div class="tools-grid__items">
+            <span class="tool-tag">C / C++</span>
+            <span class="tool-tag">Java</span>
+            <span class="tool-tag">JavaScript</span>
+            <span class="tool-tag">Python</span>
+            <span class="tool-tag">Bash</span>
+            <span class="tool-tag">Git</span>
+            <span class="tool-tag">Linux</span>
+            <span class="tool-tag">VS Code</span>
+            <span class="tool-tag">Jupyter</span>
+            <span class="tool-tag">Figma</span>
+            <span class="tool-tag">LaTeX</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS
+    ============================================================ -->
+    <section class="section projects" id="projects">
+      <div class="container">
+
+        <div class="section__label">// featured_work</div>
+        <h2 class="section__heading reveal">Projects</h2>
+
+        <div class="projects__grid">
+
+          <!-- Project 1 — Featured large card -->
+          <article class="project-card project-card--featured reveal" data-index="01">
+            <div class="project-card__meta">
+              <span class="project-card__tag">Machine Learning</span>
+              <span class="project-card__year">2024</span>
+            </div>
+            <h3 class="project-card__title">Predictive Query Optimiser</h3>
+            <p class="project-card__desc">
+              <p>
+Conducted a research study on the application of machine learning techniques to database query optimization during my internship at INSA. 
+Reviewed 11 recent studies (2024-2025),
+ comparing approaches such as reinforcement learning, graph neural networks, adaptive query processing,
+  and large language models for improving query execution and database performance.
+</p>
+            
+            <div class="project-card__stack">
+              <span class="pill">Python</span>
+              <span class="pill">PyTorch</span>
+              <span class="pill">PostgreSQL</span>
+              <span class="pill">Redis</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/Yilikal-git?tab=repositories" class="project-card__link" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                Code
+              </a>
+              <a href="#" class="project-card__link" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Demo
+              </a>
+            </div>
+            <!-- Decorative circuit-line accent -->
+            <div class="project-card__circuit" aria-hidden="true"></div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-index="02">
+            <div class="project-card__meta">
+              <span class="project-card__tag">Networks</span>
+              <span class="project-card__year">2024</span>
+            </div>
+            <h3 class="project-card__title">Distributed Packet Analyser</h3>
+            <p class="project-card__desc">
+              Real-time network traffic visualisation and anomaly detection tool built on libpcap.
+              Flags suspicious flows using statistical thresholding and rule-based signatures.
+            </p>
+            <div class="project-card__stack">
+              <span class="pill">C</span>
+              <span class="pill">libpcap</span>
+              <span class="pill">Linux</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/Yilikal-git?tab=repositories" class="project-card__link" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+            <div class="project-card__circuit" aria-hidden="true"></div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-index="03">
+            <div class="project-card__meta">
+              <span class="project-card__tag">Database</span>
+              <span class="project-card__year">2023</span>
+            </div>
+            <h3 class="project-card__title">Columnar Storage Engine</h3>
+            <p class="project-card__desc">
+              A from-scratch columnar storage prototype in C++ with run-length encoding and
+              bitset compression. Achieves 6× faster analytical scans vs row-store on OLAP workloads.
+            </p>
+            <div class="project-card__stack">
+              <span class="pill">C++</span>
+              <span class="pill">SQL</span>
+              <span class="pill">CMake</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/Yilikal-git?tab=repositories" class="project-card__link" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+            <div class="project-card__circuit" aria-hidden="true"></div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-index="04">
+            <div class="project-card__meta">
+              <span class="project-card__tag">Artificial Intelligence</span>
+              <span class="project-card__year">2023</span>
+            </div>
+            <h3 class="project-card__title"> AI-Powered Wheat Disease Classification System</h3>
+            <p class="project-card__desc">
+Developed a deep learning-based wheat disease classification system using transfer learning and convolutional neural networks.
+ Compared ResNet50, MobileNetV2, EfficientNetB3, and InceptionV3, with EfficientNetB3 achieving the best overall performance.
+ Built a web application that allows users to upload wheat leaf images and receive disease predictions with confidence scores, and treatment recommendations.
+            </p>
+            <div class="project-card__stack">
+              <span class="pill">Python</span>
+              <span class="pill">TensorFlow / Keras</span>
+              <span class="pill">Computer Vision</span>
+              <span class="pill">Transfer Learning</span>
+              <span class="pill">HTML · CSS · JavaScript</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/Yilikal-git/wheat-disease-classification" class="project-card__link" target="_blank" rel="noopener">Code ↗</a>
+              <a href="https://github.com/Yilikal-git/wheat-disease-classification" class="project-card__link" target="_blank" rel="noopener">Paper ↗</a>
+            </div>
+            <div class="project-card__circuit" aria-hidden="true"></div>
+          </article>
+
+        </div><!-- /.projects__grid -->
+
+        <div class="projects__more reveal">
+          <a href="https://github.com/Yilikal-git" target="_blank" rel="noopener" class="btn btn--outline">
+            View all on GitHub ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TIMELINE
+    ============================================================ -->
+    <section class="section timeline-section" id="timeline">
+      <div class="container">
+
+        <div class="section__label">// experience</div>
+        <h2 class="section__heading reveal">Journey</h2>
+
+        <div class="timeline">
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">2026 - Present</div>
+            <div class="timeline__card">
+              <h3 class="timeline__role">Information Science Graduate</h3>
+              <span class="timeline__org">Haramaya University</span>
+              <p>Successfully completed a Bachelor's degree in Information Science.
+                 Specialized in Artificial Intelligence, database systems, networking,
+                 and software development through academic projects and practical applications.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">2025</div>
+            <div class="timeline__card">
+              <h3 class="timeline__role">Research Intern - Machine Learning for Database Systems</h3>
+              <span class="timeline__org">Information Network Security Administration (INSA)</span>
+              <p>Conducted a research study on machine learning techniques for database query optimization.
+                 Reviewed recent literature, compared modern optimization approaches,
+                  and performed a simulation study of the Hydro adaptive scheduling framework to evaluate ML-driven database performance improvements.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">2025</div>
+            <div class="timeline__card">
+              <h3 class="timeline__role">Final Year Project</h3>
+              <span class="timeline__org">Deep Learning-Based Wheat Disease Classification</span>
+              <p>Developed an AI-powered web application for wheat disease classification using transfer learning and convolutional neural networks.
+                 Compared multiple CNN architectures and implemented a user-friendly system for disease prediction with confidence scores.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT
+    ============================================================ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+
+        <div class="section__label">// get_in_touch</div>
+        <h2 class="section__heading reveal">Let's Build Something</h2>
+
+        <div class="contact__grid">
+
+          <!-- Left — text -->
+          <div class="contact__text reveal">
+            <p>
+              Whether you have a project in mind, a research collaboration, or just want to talk
+              about distributed systems at midnight - my inbox is open.
+            </p>
+            <p class="contact__email">
+              <a href="mailto:yilikalfikru71@gmail.com">yilikalfikru71@gmail.com</a>
+            </p>
+            <div class="contact__availability">
+              <span class="hero__status-dot"></span>
+              Currently available for internships &amp; freelance work.
+            </div>
+          </div>
+
+          <!-- Right — form -->
+          <form class="contact__form reveal" id="contactForm" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="Abebe Kebede" required />
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="abebekebede@example.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="Project Inquiry" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-input form-input--textarea" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary contact__submit">
+              <span class="btn__text">Send Message</span>
+              <span class="btn__icon">→</span>
+            </button>
+
+            <div class="form-feedback" id="formFeedback" aria-live="polite"></div>
+
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__copy">
+        © <span id="year"></span> DU · Built with precision &amp; curiosity.
+      </span>
+      <div class="footer__links">
+        <a href="https://github.com/Yilikal-git"   target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/yilikal-fikru-67509436a/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:yilikalfikru71@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
