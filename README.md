@@ -8,8 +8,7 @@ The portfolio highlights my academic journey, internship experience, featured pr
 
 ## 🚀 Live Demo
 
-> **Coming Soon**
-> *(https://portfolio-git-main-yilikalfikru71-8049s-projects.vercel.app/)*
+> *https://portfolio-git-main-yilikalfikru71-8049s-projects.vercel.app/*
 
 ---
 
@@ -85,7 +84,7 @@ portfolio/
 
 **GitHub:** https://github.com/Yilikal-git
 
-**LinkedIn:** *(https://www.linkedin.com/in/yilikal-fikru-67509436a/)*
+**LinkedIn:** *https://www.linkedin.com/in/yilikal-fikru-67509436a/*
 
 ---
 
